@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>365 Jantares Proteicos Prontos | Um jantar rico em proteína para cada dia do ano</title>
+<meta name="description" content="365 jantares proteicos prontos, simples e saborosos, com a proteína e as calorias de cada porção. Acesso imediato e garantia de 15 dias.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff8ef; --card:#ffffff; --ink:#2a1a12; --muted:#6b5648;
+  --brand:#e8501c; --brand-dark:#c43d0f; --green:#1f7a4d; --gold:#f5b82e;
+  --line:#f0dfcc; --dark:#2a1a12;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.center{text-align:center}
+h2{font-size:clamp(26px,5vw,38px);font-weight:800;margin-bottom:12px}
+.sub{color:var(--muted);font-size:17px;max-width:620px;margin:0 auto 28px}
+em.hl{font-style:normal;color:var(--brand)}
+
+/* top bar */
+.topbar{background:var(--dark);color:#fff;text-align:center;padding:10px 16px;font-size:14px;font-weight:700}
+
+/* CTA */
+.cta{display:inline-block;background:var(--brand);color:#fff;font-weight:700;font-size:18px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em;padding:18px 34px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 8px 0 var(--brand-dark),0 14px 24px rgba(232,80,28,.28);transition:transform .15s,box-shadow .15s;min-height:56px}
+.cta:hover{transform:translateY(2px);box-shadow:0 6px 0 var(--brand-dark),0 10px 20px rgba(232,80,28,.28)}
+.cta.block{display:block;text-align:center;width:100%}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.cta.pulse{animation:pulse 2.2s ease-in-out infinite}
+
+/* hero */
+.hero{padding:40px 0 48px;text-align:center;background:radial-gradient(900px 400px at 50% -10%,#ffe3c4 0,transparent 70%)}
+.hero h1{font-size:clamp(34px,8vw,60px);font-weight:800;margin-bottom:14px}
+.hero .lead{font-size:clamp(17px,3.4vw,21px);color:var(--muted);max-width:640px;margin:0 auto 26px}
+.book{width:min(300px,78vw);aspect-ratio:3/4;margin:0 auto 26px;border-radius:10px 18px 18px 10px;background:linear-gradient(155deg,#ff7a3d 0,#e8501c 55%,#b83308 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:26px;box-shadow:-10px 0 0 #8f2704 inset,0 26px 50px rgba(120,40,0,.35);transform:rotate(-2.5deg);position:relative}
+.book .n{font-family:'Fraunces',serif;font-weight:800;font-size:92px;line-height:.9}
+.book .t{font-family:'Fraunces',serif;font-weight:800;font-size:30px;text-transform:uppercase;line-height:1.05;margin-top:6px}
+.book .s{font-size:14px;margin-top:14px;opacity:.95}
+.book .plate{font-size:54px;margin-bottom:8px}
+.price-old{color:var(--muted);font-size:18px}
+.price-old s{opacity:.8}
+.price-now{font-family:'Fraunces',serif;font-weight:800;font-size:64px;color:var(--green);line-height:1;margin:2px 0 18px}
+.price-now small{font-size:20px;font-family:'DM Sans',sans-serif;font-weight:500;color:var(--muted);display:block;margin-bottom:2px}
+.seals{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;margin-top:22px;font-size:14px;font-weight:700;color:var(--muted)}
+
+/* benefits */
+.grid{display:grid;gap:14px}
+.benefits{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.benefit{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;gap:14px;align-items:center;font-weight:700}
+.benefit .ic{font-size:30px;flex:none}
+.btn-row{margin-top:32px;text-align:center}
+
+/* gallery */
+.gallery{grid-template-columns:repeat(2,1fr)}
+@media(min-width:640px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.gallery{grid-template-columns:repeat(4,1fr)}}
+.dish{aspect-ratio:1/1;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;color:#fff;font-weight:700;font-size:15px;line-height:1.25;box-shadow:0 8px 18px rgba(60,30,10,.15)}
+.dish .e{font-size:44px;margin-bottom:8px}
+.dish:nth-child(4n+1){background:linear-gradient(145deg,#f08a4b,#d4531c)}
+.dish:nth-child(4n+2){background:linear-gradient(145deg,#4aa273,#1f7a4d)}
+.dish:nth-child(4n+3){background:linear-gradient(145deg,#e6a935,#c77d0d)}
+.dish:nth-child(4n){background:linear-gradient(145deg,#a8563a,#7a2f19)}
+
+/* categories */
+.more{font-family:'Fraunces',serif;font-size:clamp(24px,5vw,34px);font-weight:800;margin-bottom:6px}
+.cats{max-width:620px;margin:20px auto 0;display:grid;gap:10px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;font-weight:700;text-align:left}
+.cat span:last-child{color:var(--brand);white-space:nowrap}
+
+/* perfect for */
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.checks{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:760px;margin:24px auto 0;text-align:left}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:17px}
+.check::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;margin-top:1px}
+
+/* bonus */
+.gift{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;padding:6px 16px;border-radius:99px;font-size:14px;text-transform:uppercase;margin-bottom:12px}
+.bonuses{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:26px;text-align:left}
+.bonus{background:var(--card);border:2px dashed var(--gold);border-radius:18px;padding:20px}
+.bonus .tag{font-size:12px;font-weight:800;color:var(--brand);letter-spacing:.08em}
+.bonus h3{font-size:21px;margin:4px 0 6px}
+.bonus p{color:var(--muted);font-size:15px;margin-bottom:12px}
+.bonus .val{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.bonus .val s{color:var(--muted)}
+.bonus .free{background:var(--green);color:#fff;font-size:12px;padding:4px 10px;border-radius:99px}
+.total{margin-top:22px;font-weight:800;font-size:19px;color:var(--green)}
+
+/* plans */
+.plans{grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:stretch;margin-top:30px;text-align:left}
+.plan{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:28px 24px;position:relative;display:flex;flex-direction:column}
+.plan.best{border-color:var(--brand);box-shadow:0 18px 40px rgba(232,80,28,.18)}
+.plan .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--brand);color:#fff;font-weight:800;font-size:13px;padding:6px 16px;border-radius:99px;text-transform:uppercase;white-space:nowrap}
+.plan .kind{font-weight:800;font-size:14px;color:var(--brand);text-transform:uppercase;margin-bottom:4px}
+.plan h3{font-size:24px;margin-bottom:14px}
+.plan ul{list-style:none;display:grid;gap:9px;margin-bottom:20px;flex:1}
+.plan li{display:flex;gap:10px;font-size:16px}
+.plan li::before{content:"✓";color:var(--green);font-weight:800}
+.plan .gl li::before{content:"🎁"}
+.plan .gl{margin-top:-6px}
+.plan .pt{text-align:center;margin-bottom:14px}
+.plan .pt .o{color:var(--muted);font-size:15px}
+.plan .pt .p{font-family:'Fraunces',serif;font-weight:800;font-size:56px;color:var(--green);line-height:1}
+.wa{margin-top:26px;background:#e8f7ee;border:1px solid #bfe5cc;border-radius:16px;padding:16px;font-weight:700;text-align:center}
+.wa small{display:block;font-weight:500;color:var(--muted)}
+
+/* guarantee */
+.guar{background:var(--dark);color:#fff;border-radius:26px;padding:36px 24px;text-align:center}
+.guar .seal{font-size:54px}
+.guar .zero{color:var(--gold);font-weight:800;letter-spacing:.1em;font-size:13px;text-transform:uppercase}
+.guar h2{margin:6px 0 10px}
+.guar p{max-width:520px;margin:0 auto 22px;color:#e9d9c9;font-size:17px}
+
+/* receive */
+.recv{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-top:24px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 14px}
+.rc .i{font-size:34px}
+.rc h3{font-size:18px;margin:6px 0 2px}
+.rc p{color:var(--muted);font-size:14px}
+
+/* faq */
+.faq{max-width:720px;margin:24px auto 0;display:grid;gap:10px;text-align:left}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:16px 18px;font-weight:700;display:flex;justify-content:space-between;gap:12px;min-height:52px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--brand);flex:none}
+details[open] summary::after{content:"–"}
+details p{padding:0 18px 18px;color:var(--muted)}
+
+/* pop-up de upsell */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(42,26,18,.72);display:flex;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+.modal[hidden]{display:none}
+.modal-box{background:#fff;border-radius:22px;max-width:440px;width:100%;padding:30px 24px 22px;text-align:center;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.4);border-top:6px solid var(--brand)}
+.modal-x{position:absolute;top:8px;right:10px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:var(--muted);cursor:pointer}
+.modal-emoji{font-size:46px}
+.modal-box h3{font-size:28px;margin:4px 0 10px}
+.modal-box p{color:var(--muted);font-size:17px}
+.modal-box p b{color:var(--ink)}
+.modal-box ul{list-style:none;text-align:left;display:grid;gap:8px;margin:16px 0}
+.modal-box li{display:flex;gap:10px;font-weight:500}
+.modal-box li::before{content:"✓";color:var(--green);font-weight:800}
+.modal-box .pt{margin-bottom:16px}
+.modal-box .pt .o{color:var(--muted);font-size:15px}
+.modal-box .pt .p{font-family:'Fraunces',serif;font-weight:800;font-size:48px;color:var(--green);line-height:1}
+.skip{display:inline-block;margin-top:16px;padding:10px;color:var(--muted);font-size:14px;text-decoration:underline}
+
+footer{background:var(--dark);color:#cdb9a6;text-align:center;padding:30px 20px;font-size:14px}
+footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
+</style>
+</head>
+<body>
+
+<div class="topbar">⏰ A promoção dessa página acaba hoje, <span id="deadline">hoje</span></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <h1>365 Jantares Proteicos Prontos: <em class="hl">um para cada dia do ano</em></h1>
+    <p class="lead">Jantares ricos em proteína, simples e saborosos, com a proteína e as calorias de cada porção já calculadas. Nunca mais fique sem ideia do que fazer.</p>
+
+    <!-- Troque este bloco por <img src="capa.png" alt="..."> quando tiver a capa -->
+    <div class="book" role="img" aria-label="Capa do livro 365 Jantares Proteicos Prontos">
+      <div class="plate">🍗</div>
+      <div class="n">365</div>
+      <div class="t">Jantares<br>Proteicos</div>
+      <div class="s">Um jantar pra cada dia do ano</div>
+    </div>
+
+    <div class="price-old">De <s data-price="hero-old">R$ 197,00</s> por apenas</div>
+    <div class="price-now" data-price="hero-now">R$ 18</div>
+    <a class="cta pulse" href="#planos" data-go="plans">QUERO OS 365 JANTARES PROTEICOS</a>
+
+    <div class="seals">
+      <span>📱 Acesso imediato</span>
+      <span>🔒 Compra 100% segura</span>
+      <span>🛡️ 15 dias de garantia total</span>
+    </div>
+  </div>
+</header>
+
+<!-- BENEFÍCIOS -->
+<section>
+  <div class="wrap center">
+    <h2>Benefícios do produto:</h2>
+    <div class="grid benefits" style="margin-top:22px">
+      <div class="benefit"><span class="ic">💪</span>365 jantares ricos em proteína</div>
+      <div class="benefit"><span class="ic">⏱️</span>Menos tempo na cozinha</div>
+      <div class="benefit"><span class="ic">📖</span>Receitas simples e ilustradas</div>
+      <div class="benefit"><span class="ic">📊</span>Proteína e calorias de cada porção</div>
+      <div class="benefit"><span class="ic">💚</span>Mais sabor sem complicação</div>
+      <div class="benefit"><span class="ic">✨</span>Ideias novas todos os dias</div>
+      <div class="benefit"><span class="ic">👨‍👩‍👧</span>Jantares para a família toda</div>
+      <div class="benefit"><span class="ic">📱</span>Acesso no celular ou impresso</div>
+      <div class="benefit"><span class="ic">🛒</span>Ingredientes fáceis de achar</div>
+    </div>
+    <div class="btn-row"><a class="cta" href="#planos" data-go="plans">PEGAR MEUS JANTARES</a></div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="band">
+  <div class="wrap center">
+    <h2>Veja alguns jantares que você vai aprender:</h2>
+    <p class="sub">Uma amostra do que está dentro do livro.</p>
+    <!-- Troque cada .dish por <img src="prato-1.jpg" alt="..."> quando tiver as fotos -->
+    <div class="grid gallery">
+      <div class="dish"><span class="e">🍗</span>Strogonoff de frango proteico</div>
+      <div class="dish"><span class="e">🍤</span>Camarão ao alho com legumes</div>
+      <div class="dish"><span class="e">🥘</span>Escondidinho de frango com batata-doce</div>
+      <div class="dish"><span class="e">🍚</span>Bowl de frango com arroz e legumes</div>
+      <div class="dish"><span class="e">🥩</span>Bife acebolado com purê</div>
+      <div class="dish"><span class="e">🐟</span>Salmão ao molho de limão</div>
+      <div class="dish"><span class="e">🍜</span>Yakisoba proteico</div>
+      <div class="dish"><span class="e">🥣</span>Sopa de lentilha com frango</div>
+      <div class="dish"><span class="e">🍔</span>Hambúrguer caseiro no prato</div>
+      <div class="dish"><span class="e">🥞</span>Panqueca recheada de frango</div>
+      <div class="dish"><span class="e">🍳</span>Omelete de forno com frango desfiado</div>
+      <div class="dish"><span class="e">🍝</span>Macarrão com carne moída e legumes</div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIAS -->
+<section>
+  <div class="wrap center">
+    <div class="more">+ 353 OUTROS jantares incríveis!</div>
+    <p class="sub" style="margin-bottom:0">Divididos em categorias completas:</p>
+    <div class="cats">
+      <div class="cat"><span>Jantares Proteicos em até 20 min</span><span>60 receitas</span></div>
+      <div class="cat"><span>Frango e Aves</span><span>60 receitas</span></div>
+      <div class="cat"><span>Carnes e Cortes Magros</span><span>50 receitas</span></div>
+      <div class="cat"><span>Peixes e Frutos do Mar</span><span>40 receitas</span></div>
+      <div class="cat"><span>Ovos, Omeletes e Panquecas Proteicas</span><span>35 receitas</span></div>
+      <div class="cat"><span>Massas, Arroz e Risotos Proteicos</span><span>40 receitas</span></div>
+      <div class="cat"><span>Sopas, Caldos e Cremes Proteicos</span><span>30 receitas</span></div>
+      <div class="cat"><span>Vegetarianos com Proteína</span><span>25 receitas</span></div>
+      <div class="cat"><span>Acompanhamentos e Molhos</span><span>25 receitas</span></div>
+    </div>
+    <div class="btn-row"><a class="cta" href="#planos" data-go="plans">QUERO TODOS OS 365 JANTARES</a></div>
+  </div>
+</section>
+
+<!-- PÚBLICO -->
+<section class="band">
+  <div class="wrap center">
+    <h2>Esse livro é perfeito para você que:</h2>
+    <div class="grid checks">
+      <div class="check">Quer comer mais proteína no jantar sem enjoar</div>
+      <div class="check">Chega o fim do dia e não sabe o que fazer pro jantar</div>
+      <div class="check">Faz sempre frango com arroz e não aguenta mais</div>
+      <div class="check">Treina e quer jantares alinhados ao seu dia a dia</div>
+      <div class="check">Quer saber a proteína e as calorias de cada prato</div>
+      <div class="check">Quer cozinhar sem complicação</div>
+      <div class="check">Quer agradar toda a família</div>
+      <div class="check">Quer economizar tempo e dinheiro no mercado</div>
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<section>
+  <div class="wrap center">
+    <span class="gift">🎁 Presente especial</span>
+    <h2>COMPRE AGORA E RECEBA + 6 bônus exclusivos:</h2>
+    <div class="grid bonuses">
+      <div class="bonus"><div class="tag">BÔNUS 1</div><h3>Lista de Compras Proteica</h3><p>4 semanas organizadas pra economizar tempo e dinheiro no mercado.</p><div class="val"><s>R$ 29,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
+      <div class="bonus"><div class="tag">BÔNUS 2</div><h3>Cardápio Proteico de 30 Dias</h3><p>Plano completo de jantares pra nunca mais ficar na dúvida.</p><div class="val"><s>R$ 49,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
+      <div class="bonus"><div class="tag">BÔNUS 3</div><h3>Tabela de Proteína dos Alimentos</h3><p>Consulte rápido quanta proteína tem em cada alimento e monte seu prato.</p><div class="val"><s>R$ 27,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
+      <div class="bonus"><div class="tag">BÔNUS 4</div><h3>Marmitas Proteicas em 1 Hora</h3><p>Como preparar e congelar as marmitas da semana de uma vez só.</p><div class="val"><s>R$ 24,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
+      <div class="bonus"><div class="tag">BÔNUS 5</div><h3>50 Jantares Proteicos em Até 15 Minutos</h3><p>Receitas rápidas, saborosas e fáceis pra rotina corrida.</p><div class="val"><s>R$ 39,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
+      <div class="bonus"><div class="tag">BÔNUS 6</div><h3>Edição Sem Glúten: 100 Jantares Proteicos Adaptados</h3><p>Versões sem glúten dos jantares, pra toda a família comer a mesma coisa.</p><div class="val"><s>R$ 34,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
+    </div>
+    <div class="total">💚 VALOR TOTAL DOS BÔNUS → TUDO GRÁTIS HOJE!</div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="band" id="planos">
+  <div class="wrap center">
+    <h2>Escolha seu plano</h2>
+    <p class="sub">Oferta especial por tempo limitado · Acesso imediato</p>
+    <div class="grid plans">
+
+      <div class="plan">
+        <div class="kind">⚡ Oferta Básica</div>
+        <h3>180 Jantares Proteicos</h3>
+        <ul>
+          <li>180 jantares proteicos prontos</li>
+          <li>Proteína e calorias de cada porção</li>
+          <li>Acesso vitalício</li>
+          <li>Entrega imediata</li>
+        </ul>
+        <div class="pt"><div class="o">De <s data-price="basic-old">R$ 97,00</s> por apenas</div><div class="p" data-price="basic-now">R$ 10</div></div>
+        <a class="cta block" data-checkout="basic" href="#planos">COMPRAR AGORA</a>
+      </div>
+
+      <div class="plan best">
+        <div class="badge">Mais vendida</div>
+        <div class="kind">🔥 Super Oferta</div>
+        <h3>365 Jantares Proteicos + 6 Bônus</h3>
+        <ul>
+          <li>365 jantares proteicos prontos</li>
+          <li>Receitas para a família toda</li>
+          <li>Acesso vitalício</li>
+          <li>Entrega imediata</li>
+        </ul>
+        <div style="font-weight:800;margin-bottom:8px">BÔNUS EXCLUSIVOS!</div>
+        <ul class="gl">
+          <li>Lista de Compras Proteica</li>
+          <li>Cardápio Proteico de 30 Dias</li>
+          <li>Tabela de Proteína dos Alimentos</li>
+          <li>Marmitas Proteicas em 1 Hora</li>
+          <li>50 Jantares Proteicos em Até 15 Minutos</li>
+          <li>Edição Sem Glúten: 100 Jantares Adaptados</li>
+        </ul>
+        <div class="pt"><div class="o">De <s data-price="full-old">R$ 197,00</s> por apenas</div><div class="p" data-price="full-now">R$ 18</div></div>
+        <a class="cta block pulse" data-checkout="full" href="#planos">COMPRAR AGORA</a>
+      </div>
+    </div>
+    <div class="wa">📲 Acesso IMEDIATO no WHATSAPP!<small>Você recebe o conteúdo na hora no seu celular</small></div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section>
+  <div class="wrap">
+    <div class="guar">
+      <div class="seal">🛡️</div>
+      <div class="zero">Risco zero</div>
+      <h2>Garantia Incondicional de 15 Dias</h2>
+      <p>Teste os jantares por 15 dias. Se não ficar 100% satisfeito(a), devolvemos todo o seu dinheiro, sem perguntas.</p>
+      <a class="cta" href="#planos" data-go="plans">QUERO COMPRAR COM SEGURANÇA</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMO RECEBER -->
+<section class="band">
+  <div class="wrap center">
+    <h2>Como você vai <em class="hl">RECEBER:</em></h2>
+    <p class="sub" style="margin-bottom:0">Acesso liberado na hora, do seu jeitinho ✨</p>
+    <div class="grid recv">
+      <div class="rc"><div class="i">📱</div><h3>No Celular</h3><p>Acesse onde estiver</p></div>
+      <div class="rc"><div class="i">💻</div><h3>No Computador</h3><p>Tela grande pra cozinhar</p></div>
+      <div class="rc"><div class="i">🖨️</div><h3>Para Imprimir</h3><p>Seu caderno de receitas</p></div>
+      <div class="rc"><div class="i">⚡</div><h3>Envio Imediato</h3><p>Liberado em segundos</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap center">
+    <div style="font-weight:800;color:var(--brand);letter-spacing:.1em;font-size:13px">FAQ</div>
+    <h2>Dúvidas Frequentes</h2>
+    <div class="faq">
+      <details><summary>Como sei quanta proteína tem em cada jantar?</summary><p>Cada receita traz a quantidade de proteína e as calorias da porção, pra você escolher o jantar do dia sem fazer conta.</p></details>
+      <details><summary>Os jantares ficam gostosos de verdade?</summary><p>Sim. As receitas foram pensadas para o dia a dia, com sabor caseiro, ingredientes simples e passo a passo fácil de seguir.</p></details>
+      <details><summary>Preciso comprar ingredientes caros ou difíceis?</summary><p>Não. A maior parte das receitas usa ingredientes acessíveis e fáceis de encontrar em mercados comuns. O objetivo é facilitar sua vida, não complicar.</p></details>
+      <details><summary>Os jantares servem para a família toda?</summary><p>Sim. São jantares pensados para agradar adultos e crianças, com opções rápidas, leves, vegetarianas e especiais.</p></details>
+      <details><summary>São receitas simples de fazer?</summary><p>Sim. O material foi feito para a rotina, com passo a passo direto, ingredientes organizados e preparos fáceis de acompanhar.</p></details>
+      <details><summary>Preciso saber cozinhar para aproveitar?</summary><p>Não. Mesmo quem tem pouca prática consegue acompanhar, porque o conteúdo é simples, didático e pensado para iniciantes.</p></details>
+      <details><summary>Quanto tempo leva para preparar um jantar?</summary><p>Tem opções para todos os dias: desde jantares prontos em até 15 ou 20 minutos até receitas um pouco mais elaboradas para o fim de semana.</p></details>
+      <details><summary>Como vou receber o produto?</summary><p>Após a compra, o acesso é liberado imediatamente. Você pode abrir pelo celular, computador, tablet ou imprimir se preferir.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 15 dias de garantia incondicional. Se não ficar satisfeito(a), basta solicitar o reembolso dentro do prazo e seu dinheiro será devolvido.</p></details>
+      <details><summary>Por quanto tempo tenho acesso?</summary><p>O acesso é vitalício. Você compra uma vez e pode consultar os jantares sempre que quiser.</p></details>
+    </div>
+    <div class="btn-row"><a class="cta pulse" href="#planos" data-go="plans">VER OFERTA</a></div>
+  </div>
+</section>
+
+<footer>
+  <b>365 Jantares Proteicos Prontos</b>
+  © 2026 Todos os direitos reservados.
+</footer>
+
+<div class="modal" id="upsell" hidden role="dialog" aria-modal="true" aria-labelledby="upTitle">
+  <div class="modal-box">
+    <button class="modal-x" type="button" id="upClose" aria-label="Fechar">×</button>
+    <div class="modal-emoji">✋</div>
+    <h3 id="upTitle">Espera! Você tem certeza?</h3>
+    <p>Por apenas <b data-diff>R$ 8</b> a mais, você leva a <b>Super Oferta</b>:</p>
+    <ul>
+      <li>365 jantares proteicos (mais que o dobro de 180)</li>
+      <li>+ 6 bônus exclusivos</li>
+      <li>Acesso vitalício e entrega imediata</li>
+    </ul>
+    <div class="pt"><div class="o">De <s data-price="full-old">R$ 197,00</s> por apenas</div><div class="p" data-price="full-now">R$ 18</div></div>
+    <a class="cta block pulse" id="upYes" href="#planos">SIM, QUERO A SUPER OFERTA</a>
+    <a class="skip" id="upNo" href="#planos">Não, quero só os 180 jantares</a>
+  </div>
+</div>
+
+<script>
+/* ====== CONFIGURAÇÃO: edite aqui ====== */
+var CONFIG = {
+  prices: {
+    "hero-old":"R$ 197,00","hero-now":"R$ 18",
+    "basic-old":"R$ 97,00","basic-now":"R$ 10",
+    "full-old":"R$ 197,00","full-now":"R$ 18"
+  },
+  checkout: {
+    basic: "#planos",   /* link de checkout do plano básico */
+    full:  "#planos"    /* link de checkout do plano completo */
+  }
+};
+/* ====================================== */
+document.querySelectorAll('[data-price]').forEach(function(el){
+  var v = CONFIG.prices[el.getAttribute('data-price')]; if(v) el.textContent = v;
+});
+document.querySelectorAll('[data-checkout]').forEach(function(el){
+  el.setAttribute('href', CONFIG.checkout[el.getAttribute('data-checkout')] || '#planos');
+});
+/* pop-up: ao clicar em comprar o plano básico, oferece a Super Oferta */
+function num(s){return parseFloat(String(s).replace(/[^\d,]/g,'').replace(',','.'))||0}
+var diff = num(CONFIG.prices['full-now']) - num(CONFIG.prices['basic-now']);
+document.querySelectorAll('[data-diff]').forEach(function(el){el.textContent='R$ '+String(diff).replace('.',',')});
+var modal = document.getElementById('upsell'), lastFocus = null;
+function openModal(){lastFocus=document.activeElement;modal.hidden=false;document.body.style.overflow='hidden';document.getElementById('upYes').focus()}
+function closeModal(){modal.hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+document.querySelectorAll('[data-checkout="basic"]').forEach(function(el){
+  el.addEventListener('click',function(e){e.preventDefault();openModal()});
+});
+document.getElementById('upYes').setAttribute('href',CONFIG.checkout.full);
+document.getElementById('upNo').setAttribute('href',CONFIG.checkout.basic);
+['upYes','upNo','upClose'].forEach(function(id){document.getElementById(id).addEventListener('click',closeModal)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeModal()});
+
+var d = new Date();
+document.getElementById('deadline').textContent =
+  ('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear();
+</script>
+</body>
+</html>

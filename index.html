@@ -364,7 +364,7 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
           <li>50 Jantares Proteicos em Até 15 Minutos</li>
           <li>Edição Sem Glúten: 100 Jantares Adaptados</li>
         </ul>
-        <div class="pt"><div class="o">De <s data-price="full-old">R$ 197,00</s> por apenas</div><div class="p" data-price="full-now">R$ 18</div></div>
+        <div class="pt"><div class="o">De <s data-price="full-old">R$ 197,00</s> por apenas</div><div class="p" data-price="full-now">R$ 27,90</div></div>
         <a class="cta block pulse" data-checkout="full" href="#planos">COMPRAR AGORA</a>
       </div>
     </div>
@@ -430,13 +430,13 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
     <button class="modal-x" type="button" id="upClose" aria-label="Fechar">×</button>
     <div class="modal-emoji">✋</div>
     <h3 id="upTitle">Espera! Você tem certeza?</h3>
-    <p>Por apenas <b data-diff>R$ 8</b> a mais, você leva a <b>Super Oferta</b>:</p>
+    <p>Por apenas <b data-diff>R$ 7,90</b> a mais, você leva a <b>Super Oferta</b>:</p>
     <ul>
       <li>365 jantares proteicos (mais que o dobro de 180)</li>
       <li>+ 6 bônus exclusivos</li>
       <li>Acesso vitalício e entrega imediata</li>
     </ul>
-    <div class="pt"><div class="o">De <s data-price="full-old">R$ 197,00</s> por apenas</div><div class="p" data-price="full-now">R$ 18</div></div>
+    <div class="pt"><div class="o">De <s data-price="upsell-old">R$ 27,90</s> por apenas</div><div class="p" data-price="upsell-now">R$ 17,90</div></div>
     <a class="cta block pulse" id="upYes" href="#planos">SIM, QUERO A SUPER OFERTA</a>
     <a class="skip" id="upNo" href="#planos">Não, quero só os 180 jantares</a>
   </div>
@@ -448,11 +448,13 @@ var CONFIG = {
   prices: {
     "hero-old":"R$97,00","hero-now":"R$10",
     "basic-old":"R$ 97,00","basic-now":"R$ 10",
-    "full-old":"R$ 197,00","full-now":"R$ 18"
+    "full-old":"R$ 197,00","full-now":"R$ 27,90",
+    "upsell-old":"R$ 27,90","upsell-now":"R$ 17,90"
   },
   checkout: {
     basic: "#planos",   /* link de checkout do plano básico */
-    full:  "#planos"    /* link de checkout do plano completo */
+    full:  "#planos",   /* link de checkout do plano completo (R$ 27,90) */
+    upsell:"#planos"    /* link de checkout da oferta do pop-up (R$ 17,90) */
   }
 };
 /* ====================================== */
@@ -464,15 +466,15 @@ document.querySelectorAll('[data-checkout]').forEach(function(el){
 });
 /* pop-up: ao clicar em comprar o plano básico, oferece a Super Oferta */
 function num(s){return parseFloat(String(s).replace(/[^\d,]/g,'').replace(',','.'))||0}
-var diff = num(CONFIG.prices['full-now']) - num(CONFIG.prices['basic-now']);
-document.querySelectorAll('[data-diff]').forEach(function(el){el.textContent='R$ '+String(diff).replace('.',',')});
+var diff = num(CONFIG.prices['upsell-now']) - num(CONFIG.prices['basic-now']);
+document.querySelectorAll('[data-diff]').forEach(function(el){el.textContent='R$ '+diff.toFixed(2).replace('.',',')});
 var modal = document.getElementById('upsell'), lastFocus = null;
 function openModal(){lastFocus=document.activeElement;modal.hidden=false;document.body.style.overflow='hidden';document.getElementById('upYes').focus()}
 function closeModal(){modal.hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
 document.querySelectorAll('[data-checkout="basic"]').forEach(function(el){
   el.addEventListener('click',function(e){e.preventDefault();openModal()});
 });
-document.getElementById('upYes').setAttribute('href',CONFIG.checkout.full);
+document.getElementById('upYes').setAttribute('href',CONFIG.checkout.upsell);
 document.getElementById('upNo').setAttribute('href',CONFIG.checkout.basic);
 ['upYes','upNo','upClose'].forEach(function(id){document.getElementById(id).addEventListener('click',closeModal)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeModal()});

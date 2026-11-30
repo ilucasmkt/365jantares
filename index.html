@@ -98,9 +98,20 @@ em.hl{font-style:normal;color:var(--brand)}
 .gift{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;padding:6px 16px;border-radius:99px;font-size:14px;text-transform:uppercase;margin-bottom:12px}
 .bonuses{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:26px;text-align:left}
 .bonus{background:var(--card);border:2px dashed var(--gold);border-radius:18px;padding:20px}
-.bonus-img,.plan-img{display:block;width:100%;max-width:240px;height:auto;margin:0 auto 14px;border-radius:12px}
-.plan-img{margin-top:8px}
-.plan-img-sq{max-width:300px}
+.bonus{display:flex;gap:14px;align-items:center;padding:14px;border-radius:16px}
+.bonus-img{display:block;width:84px;height:auto;flex:none;margin:0}
+.bonus-body{flex:1;min-width:0}
+.bonus h3{font-size:17px}
+.bonus p{font-size:14px;margin-bottom:8px}
+.plan-img{display:block;width:110px;height:auto;margin:6px auto 12px}
+.grad{background:linear-gradient(to right,#ea580c,#16a34a);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.tight{padding:28px 0}
+.h-sm{font-size:clamp(22px,6vw,30px);font-weight:900;letter-spacing:-.02em;margin-bottom:10px}
+.tight .benefits{grid-template-columns:1fr;max-width:420px;margin:14px auto 0;gap:10px}
+.tight .benefit{border-radius:14px;padding:9px 12px;gap:12px;font-size:14px;font-weight:600;box-shadow:0 2px 6px rgba(60,30,10,.06)}
+.tight .benefit .ic{width:36px;height:36px;border-radius:10px;background:#fff0dc;display:grid;place-items:center;font-size:19px}
+.tight .btn-row{margin-top:20px}
+.tight .btn-row .cta{font-weight:800;letter-spacing:-.025em;font-size:clamp(14px,4.2vw,17px);padding:13px 22px;border-radius:12px;min-height:0;box-shadow:0 5px 0 var(--brand-dark),0 10px 18px rgba(232,80,28,.28)}
 .bonus .tag{font-size:12px;font-weight:800;color:var(--brand);letter-spacing:.08em}
 .bonus h3{font-size:21px;margin:4px 0 6px}
 .bonus p{color:var(--muted);font-size:15px;margin-bottom:12px}
@@ -198,10 +209,10 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
 </header>
 
 <!-- BENEFÍCIOS -->
-<section>
+<section class="tight">
   <div class="wrap center">
-    <h2>Benefícios do produto:</h2>
-    <div class="grid benefits" style="margin-top:22px">
+    <h2 class="h-sm"><span class="grad">Benefícios do Produto:</span></h2>
+    <div class="grid benefits">
       <div class="benefit"><span class="ic">💪</span>365 jantares ricos em proteína</div>
       <div class="benefit"><span class="ic">⏱️</span>Menos tempo na cozinha</div>
       <div class="benefit"><span class="ic">📖</span>Receitas simples e ilustradas</div>
@@ -282,12 +293,12 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
     <span class="gift">🎁 Presente especial</span>
     <h2>COMPRE AGORA E RECEBA + 6 bônus exclusivos:</h2>
     <div class="grid bonuses">
-      <div class="bonus"><img class="bonus-img" src="bonus-lista-compras.jpg" width="600" height="750" loading="lazy" alt="Bônus 1: Lista de Compras Proteica"><div class="tag">BÔNUS 1</div><h3>Lista de Compras Proteica</h3><p>4 semanas organizadas pra economizar tempo e dinheiro no mercado.</p><div class="val"><s>R$ 29,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
-      <div class="bonus"><img class="bonus-img" src="bonus-cardapio-30-dias.jpg" width="600" height="750" loading="lazy" alt="Bônus 2: Cardápio Proteico de 30 Dias"><div class="tag">BÔNUS 2</div><h3>Cardápio Proteico de 30 Dias</h3><p>Plano completo de jantares pra nunca mais ficar na dúvida.</p><div class="val"><s>R$ 49,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
-      <div class="bonus"><img class="bonus-img" src="bonus-tabela-proteina.jpg" width="600" height="750" loading="lazy" alt="Bônus 3: Tabela de Proteína dos Alimentos"><div class="tag">BÔNUS 3</div><h3>Tabela de Proteína dos Alimentos</h3><p>Consulte rápido quanta proteína tem em cada alimento e monte seu prato.</p><div class="val"><s>R$ 27,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
-      <div class="bonus"><img class="bonus-img" src="bonus-marmitas.jpg" width="600" height="750" loading="lazy" alt="Bônus 4: Marmitas Proteicas em 1 Hora"><div class="tag">BÔNUS 4</div><h3>Marmitas Proteicas em 1 Hora</h3><p>Como preparar e congelar as marmitas da semana de uma vez só.</p><div class="val"><s>R$ 24,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
-      <div class="bonus"><img class="bonus-img" src="bonus-50-jantares.jpg" width="600" height="750" loading="lazy" alt="Bônus 5: 50 Jantares Proteicos em Até 15 Minutos"><div class="tag">BÔNUS 5</div><h3>50 Jantares Proteicos em Até 15 Minutos</h3><p>Receitas rápidas, saborosas e fáceis pra rotina corrida.</p><div class="val"><s>R$ 39,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
-      <div class="bonus"><img class="bonus-img" src="bonus-sem-gluten.jpg" width="600" height="750" loading="lazy" alt="Bônus 6: Edição Sem Glúten, 100 Jantares Proteicos Adaptados"><div class="tag">BÔNUS 6</div><h3>Edição Sem Glúten: 100 Jantares Proteicos Adaptados</h3><p>Versões sem glúten dos jantares, pra toda a família comer a mesma coisa.</p><div class="val"><s>R$ 34,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div>
+      <div class="bonus"><img class="bonus-img" src="bonus-lista-compras.webp" width="240" height="300" loading="lazy" alt="Bônus 1: Lista de Compras Proteica"><div class="bonus-body"><div class="tag">BÔNUS 1</div><h3>Lista de Compras Proteica</h3><p>4 semanas organizadas pra economizar tempo e dinheiro no mercado.</p><div class="val"><s>R$ 29,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div></div>
+      <div class="bonus"><img class="bonus-img" src="bonus-cardapio-30-dias.webp" width="240" height="300" loading="lazy" alt="Bônus 2: Cardápio Proteico de 30 Dias"><div class="bonus-body"><div class="tag">BÔNUS 2</div><h3>Cardápio Proteico de 30 Dias</h3><p>Plano completo de jantares pra nunca mais ficar na dúvida.</p><div class="val"><s>R$ 49,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div></div>
+      <div class="bonus"><img class="bonus-img" src="bonus-tabela-proteina.webp" width="240" height="300" loading="lazy" alt="Bônus 3: Tabela de Proteína dos Alimentos"><div class="bonus-body"><div class="tag">BÔNUS 3</div><h3>Tabela de Proteína dos Alimentos</h3><p>Consulte rápido quanta proteína tem em cada alimento e monte seu prato.</p><div class="val"><s>R$ 27,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div></div>
+      <div class="bonus"><img class="bonus-img" src="bonus-marmitas.webp" width="240" height="300" loading="lazy" alt="Bônus 4: Marmitas Proteicas em 1 Hora"><div class="bonus-body"><div class="tag">BÔNUS 4</div><h3>Marmitas Proteicas em 1 Hora</h3><p>Como preparar e congelar as marmitas da semana de uma vez só.</p><div class="val"><s>R$ 24,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div></div>
+      <div class="bonus"><img class="bonus-img" src="bonus-50-jantares.webp" width="240" height="300" loading="lazy" alt="Bônus 5: 50 Jantares Proteicos em Até 15 Minutos"><div class="bonus-body"><div class="tag">BÔNUS 5</div><h3>50 Jantares Proteicos em Até 15 Minutos</h3><p>Receitas rápidas, saborosas e fáceis pra rotina corrida.</p><div class="val"><s>R$ 39,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div></div>
+      <div class="bonus"><img class="bonus-img" src="bonus-sem-gluten.webp" width="240" height="300" loading="lazy" alt="Bônus 6: Edição Sem Glúten, 100 Jantares Proteicos Adaptados"><div class="bonus-body"><div class="tag">BÔNUS 6</div><h3>Edição Sem Glúten: 100 Jantares Proteicos Adaptados</h3><p>Versões sem glúten dos jantares, pra toda a família comer a mesma coisa.</p><div class="val"><s>R$ 34,90</s><span class="free">✓ GRÁTIS HOJE</span></div></div></div>
     </div>
     <div class="total">💚 VALOR TOTAL DOS BÔNUS → TUDO GRÁTIS HOJE!</div>
   </div>
@@ -301,7 +312,7 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
     <div class="grid plans">
 
       <div class="plan">
-        <img class="plan-img" src="plano-180-jantares.jpg" width="600" height="750" loading="lazy" alt="180 Jantares Proteicos com a Chef Marcelinha">
+        <img class="plan-img" src="plano-180-jantares.webp" width="240" height="300" loading="lazy" alt="180 Jantares Proteicos com a Chef Marcelinha">
         <div class="kind">⚡ Oferta Básica</div>
         <h3>180 Jantares Proteicos</h3>
         <ul>
@@ -316,7 +327,6 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
 
       <div class="plan best">
         <div class="badge">Mais vendida</div>
-        <img class="plan-img plan-img-sq" src="hero.jpg" width="1254" height="1254" loading="lazy" alt="365 Jantares Proteicos Prontos com a Chef Marcelinha">
         <div class="kind">🔥 Super Oferta</div>
         <h3>365 Jantares Proteicos + 6 Bônus</h3>
         <ul>

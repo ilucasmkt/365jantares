@@ -13,8 +13,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Arial,Helvetica,sans-serif;line-height:1.15;letter-spacing:-.01em}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.15;letter-spacing:-.01em}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 section{padding:56px 0}
 .center{text-align:center}
@@ -37,17 +37,32 @@ em.hl{font-style:normal;color:var(--brand)}
 .hero h1{font-size:clamp(34px,8vw,60px);font-weight:800;margin-bottom:14px}
 .hero .lead{font-size:clamp(17px,3.4vw,21px);color:var(--muted);max-width:640px;margin:0 auto 26px}
 .book{width:min(300px,78vw);aspect-ratio:3/4;margin:0 auto 26px;border-radius:10px 18px 18px 10px;background:linear-gradient(155deg,#ff7a3d 0,#e8501c 55%,#b83308 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:26px;box-shadow:-10px 0 0 #8f2704 inset,0 26px 50px rgba(120,40,0,.35);transform:rotate(-2.5deg);position:relative}
-.book .n{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:92px;line-height:.9}
-.book .t{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;line-height:1.05;margin-top:6px}
+.book .n{font-family:Poppins,system-ui,sans-serif;font-weight:800;font-size:92px;line-height:.9}
+.book .t{font-family:Poppins,system-ui,sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;line-height:1.05;margin-top:6px}
 .book .s{font-size:14px;margin-top:14px;opacity:.95}
 .book .plate{font-size:54px;margin-bottom:8px}
 .price-old{color:var(--muted);font-size:18px}
 .price-old s{opacity:.8}
-.price-now{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:64px;color:var(--green);line-height:1;margin:2px 0 18px}
-.price-now small{font-size:20px;font-family:Arial,Helvetica,sans-serif;font-weight:500;color:var(--muted);display:block;margin-bottom:2px}
+.price-now{font-family:Poppins,system-ui,sans-serif;font-weight:800;font-size:64px;color:var(--green);line-height:1;margin:2px 0 18px}
+.price-now small{font-size:20px;font-family:Poppins,system-ui,sans-serif;font-weight:500;color:var(--muted);display:block;margin-bottom:2px}
 .seals{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;margin-top:22px;font-size:14px;font-weight:700;color:var(--muted)}
 
 .hero-img{display:block;width:min(560px,100%);height:auto;margin:0 auto 26px;border-radius:20px;box-shadow:0 26px 50px rgba(120,40,0,.25)}
+
+/* primeira dobra compacta (tudo visível no celular) */
+.topbar{padding:8px 12px;font-size:13px}
+.hero{padding:14px 0 28px}
+.hero h1{font-size:clamp(26px,7.4vw,48px);font-weight:900;letter-spacing:-.025em;line-height:1.15;margin-bottom:8px}
+.hero h1 .grad{background:linear-gradient(to right,#ea580c,#16a34a);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero .lead{font-size:clamp(14px,3.9vw,18px);font-weight:600;line-height:1.4;margin:0 auto 10px;max-width:560px}
+.hero-img{width:min(100%,340px);width:clamp(170px,calc(100dvh - 505px),360px);max-width:100%;height:auto;aspect-ratio:1/1;margin:0 auto 10px}
+.hero .cap{font-size:clamp(13px,3.6vw,16px);font-weight:500;color:var(--muted);line-height:1.4;max-width:420px;margin:0 auto 8px}
+.hero .de,.hero .por{color:#dc2626;font-size:16px}
+.hero .de{font-weight:600;text-decoration:line-through}
+.hero .por{font-weight:500}
+.hero .price-hero{font-weight:800;font-size:clamp(44px,13vw,60px);line-height:1.1;color:#16a34a;margin:0 0 8px}
+.hero .cta{font-weight:800;letter-spacing:-.025em;font-size:clamp(17px,5vw,22px);padding:16px 28px;border-radius:16px;min-height:0}
+.hero .seals{margin-top:12px;font-size:13px;font-weight:400;gap:4px 16px}
 
 /* benefits */
 .grid{display:grid;gap:14px}
@@ -68,7 +83,7 @@ em.hl{font-style:normal;color:var(--brand)}
 .dish:nth-child(4n){background:linear-gradient(145deg,#a8563a,#7a2f19)}
 
 /* categories */
-.more{font-family:Arial,Helvetica,sans-serif;font-size:clamp(24px,5vw,34px);font-weight:800;margin-bottom:6px}
+.more{font-family:Poppins,system-ui,sans-serif;font-size:clamp(24px,5vw,34px);font-weight:800;margin-bottom:6px}
 .cats{max-width:620px;margin:20px auto 0;display:grid;gap:10px}
 .cat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;font-weight:700;text-align:left}
 .cat span:last-child{color:var(--brand);white-space:nowrap}
@@ -105,7 +120,7 @@ em.hl{font-style:normal;color:var(--brand)}
 .plan .gl{margin-top:-6px}
 .plan .pt{text-align:center;margin-bottom:14px}
 .plan .pt .o{color:var(--muted);font-size:15px}
-.plan .pt .p{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:56px;color:var(--green);line-height:1}
+.plan .pt .p{font-family:Poppins,system-ui,sans-serif;font-weight:800;font-size:56px;color:var(--green);line-height:1}
 .wa{margin-top:26px;background:#e8f7ee;border:1px solid #bfe5cc;border-radius:16px;padding:16px;font-weight:700;text-align:center}
 .wa small{display:block;font-weight:500;color:var(--muted)}
 
@@ -146,7 +161,7 @@ details p{padding:0 18px 18px;color:var(--muted)}
 .modal-box li::before{content:"✓";color:var(--green);font-weight:800}
 .modal-box .pt{margin-bottom:16px}
 .modal-box .pt .o{color:var(--muted);font-size:15px}
-.modal-box .pt .p{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:48px;color:var(--green);line-height:1}
+.modal-box .pt .p{font-family:Poppins,system-ui,sans-serif;font-weight:800;font-size:48px;color:var(--green);line-height:1}
 .skip{display:inline-block;margin-top:16px;padding:10px;color:var(--muted);font-size:14px;text-decoration:underline}
 
 footer{background:var(--dark);color:#cdb9a6;text-align:center;padding:30px 20px;font-size:14px}
@@ -160,14 +175,16 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
 <!-- HERO -->
 <header class="hero">
   <div class="wrap">
-    <h1>365 Jantares Proteicos Prontos: <em class="hl">um para cada dia do ano</em></h1>
-    <p class="lead">Jantares ricos em proteína, simples e saborosos, com a proteína e as calorias de cada porção já calculadas. Nunca mais fique sem ideia do que fazer.</p>
+    <h1><span class="grad">365 Jantares Proteicos Prontos</span></h1>
+    <p class="lead">Jantares ricos em proteína, simples e saborosos, pra você nunca mais ficar sem ideia do que fazer</p>
 
     <img class="hero-img" src="hero.jpg" width="1254" height="1254" alt="365 Jantares Proteicos Prontos com a Chef Marcelinha: livro, celular e pratos proteicos">
 
-    <div class="price-old">De <s data-price="hero-old">R$ 197,00</s> por apenas</div>
-    <div class="price-now" data-price="hero-now">R$ 18</div>
-    <a class="cta pulse" href="#planos" data-go="plans">QUERO OS 365 JANTARES PROTEICOS</a>
+    <p class="cap">Com a proteína e as calorias de cada porção já calculadas</p>
+
+    <div class="pricebox"><span class="de">De <span data-price="hero-old">R$97,00</span></span> <span class="por">por apenas</span></div>
+    <p class="price-hero" data-price="hero-now">R$10</p>
+    <a class="cta pulse" href="#planos" data-go="plans">QUERO MEUS JANTARES PROTEICOS</a>
 
     <div class="seals">
       <span>📱 Acesso imediato</span>
@@ -394,7 +411,7 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
 /* ====== CONFIGURAÇÃO: edite aqui ====== */
 var CONFIG = {
   prices: {
-    "hero-old":"R$ 197,00","hero-now":"R$ 18",
+    "hero-old":"R$97,00","hero-now":"R$10",
     "basic-old":"R$ 97,00","basic-now":"R$ 10",
     "full-old":"R$ 197,00","full-now":"R$ 18"
   },

@@ -140,6 +140,28 @@ em.hl{font-style:normal;color:var(--brand)}
 .wa{margin-top:26px;background:#e8f7ee;border:1px solid #bfe5cc;border-radius:16px;padding:16px;font-weight:700;text-align:center}
 .wa small{display:block;font-weight:500;color:var(--muted)}
 
+/* ofertas no estilo do exemplo: 2 cards lado a lado sobre fundo verde */
+#planos{background:linear-gradient(180deg,#2f6b5a 0,#1f4f41 100%);border:0;padding:40px 0 44px}
+#planos h2,#planos .sub{color:#fff}
+#planos .sub{opacity:.9;margin-bottom:14px}
+#planos .plans{grid-template-columns:1fr 1fr;gap:10px;margin:18px auto 0;max-width:760px;align-items:stretch}
+#planos .plan{padding:20px 12px 14px;border-radius:22px;border:0;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+#planos .plan:first-child{border-top:7px solid #ea580c}
+#planos .plan.best{border:0;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+#planos .plan .badge{top:-9px;left:auto;right:-4px;transform:none;background:#ef2b2b;color:#fff;font-size:10px;padding:4px 9px;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+#planos .plan .kind{display:inline-block;align-self:center;background:#ffe9d2;color:#ea580c;border-radius:99px;padding:5px 11px;font-size:10.5px;font-weight:800;margin:0 auto}
+#planos .plan h3{color:#ea580c;font-size:clamp(15px,4.4vw,21px);font-weight:900;text-align:center;margin:10px 0 12px;line-height:1.2}
+#planos .plan ul{flex:none;align-content:start;gap:8px;margin-bottom:12px;text-align:left}
+#planos .plan li{font-size:clamp(12.5px,3.3vw,15px);line-height:1.35;gap:8px}
+#planos .plan li::before{flex:none}
+#planos .plan .gl{margin-top:0}
+#planos .plan div[style*="BÔNUS"],#planos .plan .bonus-title{color:#ea580c}
+#planos .plan .pt{margin-top:auto;margin-bottom:12px}
+#planos .plan .pt .o{color:#dc2626;text-decoration:line-through;font-weight:700;font-size:clamp(11px,3vw,13px)}
+#planos .plan .pt .o s{color:#dc2626}
+#planos .plan .pt .p{color:#2a6b58;font-size:clamp(30px,9vw,42px)}
+#planos .plan .cta.block{padding:12px 8px}
+
 /* guarantee */
 .guar{background:var(--dark);color:#fff;border-radius:26px;padding:36px 24px;text-align:center}
 .guar .seal{font-size:54px}
@@ -333,7 +355,7 @@ footer b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
           <li>Acesso vitalício</li>
           <li>Entrega imediata</li>
         </ul>
-        <div style="font-weight:800;margin-bottom:8px">BÔNUS EXCLUSIVOS!</div>
+        <div class="bonus-title" style="font-weight:800;margin-bottom:8px;text-align:center;font-size:12.5px">BÔNUS EXCLUSIVOS!</div>
         <ul class="gl">
           <li>Lista de Compras Proteica</li>
           <li>Cardápio Proteico de 30 Dias</li>
